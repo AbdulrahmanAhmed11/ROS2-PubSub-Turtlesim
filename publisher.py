@@ -12,7 +12,6 @@ class CustomPublisher(Node):
 
     def timer_callback(self):
         msg = String()
-        # هذه هي رسالتنا المخصصة بدلاً من Hello World
         msg.data = " I'm EE student,Focus on Robotics. - Msg ID: %d" % self.i
         self.publisher_.publish(msg)
         self.get_logger().info('Publishing: "%s"' % msg.data)
